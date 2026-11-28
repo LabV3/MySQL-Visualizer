@@ -15,7 +15,7 @@
   Inspired by phpMyAdmin's Designer view — rebuilt with a crisp dark/light UI, smooth Bezier foreign-key curves, and zero 1999 clutter.
 </p>
 
-[Features](#-features) • [Preview](#-preview) • [Build & Install](#-build--install) • [Controls & Shortcuts](#-controls--shortcuts) • [Project Structure](#-project-structure)
+[Features](#-features) • [Build & Install](#-build--install) • [Controls & Shortcuts](#-controls--shortcuts) • [Project Structure](#-project-structure)
 
 </div>
 
@@ -29,14 +29,6 @@
 - **Fresh Auto-Layout**: Computes a clean topological hierarchy on every open (drag tables freely during your session; reopening resets cleanly to the auto-layout).
 - **Modern Canvas UX**: Smooth pan & cursor-centered zoom, live table/column search (`Ctrl+K`), optional 20px grid snap (off by default), live minimap, Dark/Light theme toggle, and standalone **SVG Export**.
 - **Auto-Detected Workbench Connection**: Reads saved connections (including custom ports like `44444`) from `%APPDATA%\MySQL\Workbench\connections.xml`.
-
----
-
-## 🎨 Preview
-
-<p align="center">
-  <img src="assets/preview-banner.jpg" alt="MySQL Visualizer Interactive Canvas" width="800" />
-</p>
 
 ---
 
