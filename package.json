@@ -1,0 +1,12 @@
+{
+  "name": "mysql-visualizer",
+  "version": "1.0.0",
+  "description": "Modern interactive ER / Schema Designer plugin for MySQL Workbench 26.x (Electron)",
+  "main": "Source/mwb-visual-plugin.cjs",
+  "scripts": {
+    "check": "node --check Source/mwb-visual-plugin.cjs && node --check Source/db-introspect.cjs && node --check Source/ui-preload.cjs && node --check Source/ui/app.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.5"
+  }
+}
