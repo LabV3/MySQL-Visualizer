@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.png" alt="MySQL Visualizer Hero Banner" width="840" />
+<img src="assets/hero-banner.jpg" alt="MySQL Visualizer Hero Banner" width="840" />
 
 # 🗄️ MySQL Visualizer
 ### Modern Interactive ER & Schema Designer Plugin for MySQL Workbench 26.x
@@ -35,7 +35,7 @@
 ## 🎨 Preview
 
 <p align="center">
-  <img src="assets/preview-banner.png" alt="MySQL Visualizer Interactive Canvas" width="800" />
+  <img src="assets/preview-banner.jpg" alt="MySQL Visualizer Interactive Canvas" width="800" />
 </p>
 
 ---
